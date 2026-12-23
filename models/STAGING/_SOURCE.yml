@@ -1,0 +1,30 @@
+version: 2
+sources:
+  - name: CORE_BANKING
+    database: MERIDIAN_RAW
+    tables:
+      - name: ACCOUNT
+      - name: ACCOUNT_HOLDER
+      - name: CUSTOMER
+      - name: TRANSACTIONS
+      - name: TRANSACTIONS_QUARANTINE
+
+  - name: CARDS
+    database: MERIDIAN_RAW
+    tables:
+      - name: CARD_AUTHORISATION
+      - name: CARD_SETTLEMENT
+
+  - name: LEDGER
+    database: MERIDIAN_RAW
+    tables:
+     - name: GL_JOURNAL_LINE
+      
+  - name: REFERENCE
+    database: MERIDIAN_RAW
+    tables:
+      - name: BRANCH
+      - name: FX_RATE
+      - name: PRODUCT
+
+  
